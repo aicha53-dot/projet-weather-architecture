@@ -1,0 +1,51 @@
+# Environment and secrets
+.env
+**/.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Airflow and application logs
+logs/
+airflow/logs/
+**/logs/
+*.log
+
+# Local data exports and temporary files
+data/*.csv
+data/*.parquet
+data/*.json
+data/*.tmp
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Docker/local runtime files
+plugins/__pycache__/
+airflow.db
+standalone_admin_password.txt
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
